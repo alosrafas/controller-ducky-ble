@@ -1,4 +1,4 @@
-CONTROLLER SWITCH
+CONTROLLER XBOX
 REM Farm Spirhalite Shards, Spirhalite Gems, Rare Items, and XP in Splatoon Raiders
 
 REM A certain build and setup is required for this farm to work. Please read the following instructions carefully.
@@ -29,7 +29,7 @@ REM Approach the tower
 PUSH Y
 PUSH LS_UP
 DELAY 2500
-PUSH ZL
+PUSH LT
 DELAY 200
 PUSH LS_RIGHT
 DELAY 1200
@@ -43,7 +43,7 @@ PUSH LS_RIGHT
 DELAY 1000
 RELEASE LS_RIGHT
 DELAY 1400
-RELEASE ZL
+RELEASE LT
 RELEASE LS_UP
 PRESS X
 DELAY 1500
@@ -53,14 +53,14 @@ PRESS B
 DELAY 200
 PRESS B
 DELAY 1000
-PRESS L
+PRESS LB
 DELAY 1000
-PRESS L
+PRESS LB
 DELAY 1000
-PRESS R
+PRESS RB
 DELAY 1000
 PRESS A
-PRESS R
+PRESS RB
 DELAY 7000
 
 REM Adjust to get the treasure

@@ -1,4 +1,4 @@
-CONTROLLER SWITCH
+CONTROLLER XBOX
 
 REM Useful for shiny hunting in Wild Zone 3 in Pokemon Legends Z-A
 

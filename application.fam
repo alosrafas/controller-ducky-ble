@@ -1,13 +1,14 @@
 App(
-    appid="controller_ducky",
-    name="Controller Ducky",
+    appid="controller_ducky_ble",
+    name="Controller Ducky BLE",
     apptype=FlipperAppType.EXTERNAL,
-    entry_point="controller_ducky_main",
+    entry_point="controller_ducky_ble_main",
     stack_size=4 * 1024,
-    fap_category="USB",
-    fap_version="1.0",
-    fap_description="Controller Ducky turns your Flipper Zero into a USB game controller with live input and customizable gameplay automation.",
-    requires=["gui", "input"],
     fap_icon="images/icon.png",
-    fap_icon_assets="images"
+    fap_icon_assets="images",
+    fap_category="Bluetooth",
+    fap_author="alosrafas",
+    fap_weburl="https://github.com/alosrafas/controller-ducky-ble",
+    fap_version="1.0",
+    fap_description="Controller Ducky over Bluetooth LE: emulates an Xbox Wireless Controller with live input and Ducky-style gameplay scripts.",
 )

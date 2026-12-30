@@ -1,4 +1,4 @@
-CONTROLLER SWITCH
+CONTROLLER XBOX
 
 REM Take and hatch eggs from the daycare in Pokemon Brilliant Diamond or Shining Pearl.
 
@@ -22,7 +22,7 @@ REM Run around and wait for the old man outside the daycare to face east. This m
 
 REM Face the old man from his right (east) side so that pressing A will talk to him.
 
-PRESS R
+PRESS RB
 
 REPEAT START
 
@@ -57,7 +57,7 @@ DELAY 500
 REM Fly to Pokecenter in Solaceon Town
 PRESS X
 DELAY 1000
-PRESS PLUS
+PRESS MENU
 DELAY 1000
 PRESS A
 DELAY 1000
@@ -79,7 +79,7 @@ PRESS RIGHT
 DELAY 500
 
 REM Get on bicycle
-PRESS PLUS
+PRESS MENU
 DELAY 500
 PRESS LEFT
 DELAY 1000
@@ -132,7 +132,7 @@ DELAY 2000
 RELEASE ALL
 PRESS X
 DELAY 1000
-PRESS PLUS
+PRESS MENU
 DELAY 1000
 PRESS A
 DELAY 1000

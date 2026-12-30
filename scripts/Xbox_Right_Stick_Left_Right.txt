@@ -1,0 +1,8 @@
+CONTROLLER XBOX
+
+REM Move the right stick left and right forever (press Back to stop)
+
+REPEAT START
+HOLD RS_LEFT 500
+HOLD RS_RIGHT 500
+REPEAT END

@@ -1,4 +1,4 @@
-CONTROLLER SWITCH
+CONTROLLER XBOX
 
 REM Classic cheat code present in a lot of video games
 
@@ -22,4 +22,4 @@ PRESS B
 DELAY 200
 PRESS A
 DELAY 200
-PRESS PLUS
+PRESS MENU
