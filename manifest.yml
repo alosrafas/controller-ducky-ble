@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/alosrafas/controller-ducky-ble.git
-    commit_sha: d63fbbe
+    commit_sha: 1c9c763f8d01ab27232b025f28c38b8f75e602b5
 short_description: BLE Xbox controller and Ducky scripts for Flipper Zero
 description: |
   Controller Ducky BLE turns your Flipper Zero into a Bluetooth LE Xbox Wireless Controller.
